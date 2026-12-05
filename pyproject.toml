@@ -1,0 +1,21 @@
+[project]
+name = "advent2026"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [ "toml>=0.10.2",]
+
+[build-system]
+requires = [ "hatchling",]
+build-backend = "hatchling.build"
+
+[project.scripts]
+new = "new:main"
+day1 = "day1.day1:main"
+day2 = "day2.day2:main"
+day3 = "day3.day3:main"
+
+[tool.pytest.ini_options]
+pythonpath = [ ".",]
+
+[tool.hatch.build.targets.wheel]
+packages = [ ".",]
